@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: MortalYar/demo-action@v1
+      - uses: MortalYar/demo-action@dc1440af1b902a0f4022c419a0a63548fec5e7c3  # v1 (honest)
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
